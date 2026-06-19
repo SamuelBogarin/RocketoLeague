@@ -1,0 +1,51 @@
+{
+  "rooms": [
+    "General"
+  ],
+  "messages": {
+    "General": [
+      {
+        "id": 1781062032924,
+        "room": "General",
+        "user": "Bruno",
+        "text": "Hola buenas tardes",
+        "createdAt": "2026-06-10T03:27:12.924Z"
+      },
+      {
+        "id": 1781062042874,
+        "room": "General",
+        "user": "Coco",
+        "text": "Hola a todos",
+        "createdAt": "2026-06-10T03:27:22.874Z"
+      },
+      {
+        "id": 1781062047052,
+        "room": "General",
+        "user": "Coco",
+        "text": "🐗🐽🐷🐖🤙🤣",
+        "createdAt": "2026-06-10T03:27:27.052Z"
+      },
+      {
+        "id": 1781062177846,
+        "room": "General",
+        "user": "Brunoi",
+        "text": "coco cat",
+        "createdAt": "2026-06-10T03:29:37.846Z"
+      },
+      {
+        "id": 1781062184270,
+        "room": "General",
+        "user": "Brunoi",
+        "text": "www.google.cl",
+        "createdAt": "2026-06-10T03:29:44.270Z"
+      },
+      {
+        "id": 1781062510492,
+        "room": "General",
+        "user": "canela",
+        "text": "hola buenas tardes a todos",
+        "createdAt": "2026-06-10T03:35:10.492Z"
+      }
+    ]
+  }
+}

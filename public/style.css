@@ -1,0 +1,334 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#111c4e;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+    background:linear-gradient(135deg,#000000,#0113b1);
+    padding:20px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 4px 10px rgba(0, 0, 0, 0.3);
+
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:2rem;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav a{
+    color:rgb(253, 253, 253);
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ffcc00;
+}
+
+/* HERO */
+
+.hero{
+    height:90vh;
+    background:url("https://wallpaperaccess.com/full/5914035.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content{
+    background-image: url("roketo.2.png");
+    padding:75px;
+    border-radius:40px;
+    animation:zoom 1s infinite alternate;
+    
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.2rem;
+}
+
+@keyframes zoom{
+    from{transform:scale(1);}
+    to{transform:scale(1.03);}
+}
+
+/* SECCIONES */
+
+section{
+    padding:80px 10%;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:2.5rem;
+    color:#fffdfd;
+}
+
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#18478d;
+    padding:25px;
+    border-radius:15px;
+    transition:.4s;
+    box-shadow:0 0 20px rgba(10, 152, 180, 0.15);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(0,212,255,.5);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#00d4ff;
+}
+
+/* INFOGRAFÍA */
+
+.infografia{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.info-box{
+    background:#361818;
+    width:350px;
+    padding:55px;
+    border-radius:15px;
+    text-align:center;
+    transition:.4s;
+}
+
+.info-box:hover{
+    transform:scale(1.05);
+}
+
+.numero{
+    font-size:3rem;
+    color:#ffcc00;
+    font-weight:bold;
+}
+
+/* BOTÓN */
+
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:12px 25px;
+    background:#00d4ff;
+    color:rgb(27, 26, 90);
+    text-decoration:none;
+    border-radius:15px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#ffcc00;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#000000;
+}
+
+/* ANIMACIONES */
+
+.hidden{
+    opacity:0;
+    transform:translateY(50px);
+    transition:all 1s;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+}
+
+.icono{
+
+width:70px;
+
+height:70px;
+
+vertical-align:middle;
+
+margin-right:10px;
+
+}
+
+.icono-auto{
+
+width:100%;
+
+height:180px;
+
+object-fit:contain;
+
+border-radius:10px;
+
+}
+
+.gif{
+    width: 320px;       /* ancho */
+    height: auto;       /* mantiene proporción */
+    border-radius: 20px; /* esquinas redondeadas */
+    display: block;
+    margin: auto;       /* centrar */
+}
+
+
+.contacto{
+
+width:85%;
+
+margin:auto;
+
+text-align:center;
+
+}
+
+.rocket-form{
+
+background:#18478d;
+
+padding:40px;
+
+border-radius:20px;
+
+max-width:700px;
+
+margin:auto;
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+box-shadow:0 0 20px rgba(0,0,0,.3);
+
+}
+
+.rocket-form input,
+.rocket-form textarea{
+
+padding:18px;
+
+border:none;
+
+border-radius:12px;
+
+background:#102f63;
+
+color:white;
+
+font-size:17px;
+
+outline:none;
+
+}
+
+.rocket-form input::placeholder,
+.rocket-form textarea::placeholder{
+
+color:#cfd9ff;
+
+}
+
+.rocket-form textarea{
+
+height:140px;
+
+resize:none;
+
+}
+
+.rocket-form button{
+
+padding:16px;
+
+background:#00d4ff;
+
+border:none;
+
+border-radius:12px;
+
+font-size:18px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.rocket-form button:hover{
+
+background:#ffcc00;
+
+transform:scale(1.03);
+
+}

@@ -1,0 +1,22 @@
+{
+  "name": "pagina-rocket-league",
+  "version": "1.0.0",
+  "description": "*   **`public/`**: Contiene los archivos estáticos (HTML, CSS, Imágenes).\r *   **`routes/`**: Definición de los endpoints y rutas de la aplicación.\r *   **`controllers/`**: Lógica de procesamiento de las peticiones.\r *   **`middlewares/`**: Funciones de filtrado (Logs, validaciones de seguridad).\r *   **`services/`**: Lógica de negocio pesada (opcional).\r *   **`server.js`**: Punto de entrada y orquestador del servidor.",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npm --prefix \"Pagina Rocket league\" start"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.2.1",
+    "install": "^0.13.0",
+    "npm": "^11.17.0",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {}
+}
